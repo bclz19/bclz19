@@ -1,6 +1,5 @@
-- 👋 Hi, I’m @bclz19
-- 👀 I’m interested in robotics, computer vision. Nowadays, I focused on using reforcement learning to solve ornithopter navigation problems.
-- 🌱 I’m currently learning robotics in ZJU
+- 👋 Hi, I’m @bclz19, an undergraduate student at Zhejiang University.
+- 👀 I’m interested in humanoid robotics, especially humanoid sports.
 - 📫 Reach me chen.fang@zju.edu.cn
 - welcome visit [chenfang04](https://chenfang04.github.io/)
 
